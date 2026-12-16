@@ -2,9 +2,9 @@
 
 # Kane
 
-**Agent Systems · Retrieval · AI Products**
+**Agent Systems · Retrieval · Multimodal UAV Detection**
 
-I build AI tools that show where an answer came from and let people review what happens next.
+Exploring infinite possibilities within the certainty of logic.
 
 [简体中文](https://github.com/Kane-952) · [Projects](#-selected-work) · [Open Source](#-open-source) · [Activity](https://github.com/Kane-952?tab=overview#year-list-container)
 
@@ -14,13 +14,17 @@ I build AI tools that show where an answer came from and let people review what 
 
 ## 🧠 Research Focus
 
-| Retrieval & Evidence | Agents & Interaction |
+| Agents & Retrieval | Multimodal UAV Detection |
 | :--- | :--- |
-| Hybrid search and reranking | Tracking changes of intent across turns |
-| Policy versions, scope and citation checks | Previewing and approving edits |
-| Regression tests from user feedback | Stopping conditions and outcome reporting |
+| Hybrid retrieval, reranking and citation checks | Drone detection in visible and infrared imagery |
+| Tracking changes of intent across turns | Temporal alignment of images, radar point clouds and audio |
+| Edit previews, user approval and regression tests | Robustness across day, night and missing sensor inputs |
 
-**One question I keep coming back to** — When a new message changes a plan, how does an agent decide what to update and what to keep?
+### 🛸 Multimodal UAV Detection · Ongoing Research
+
+**When daylight fades or the image blurs, which sensors can still help us spot a drone?**
+
+I start with visible and infrared imagery and study when radar point clouds and audio can complement vision. Comparing sensor observations from the same flight lets me ask which missed detections we can recover and when extra inputs introduce false alarms.
 
 ## ⚡ Selected Work
 
@@ -51,6 +55,6 @@ I like to start with a sentence that can trip up a system. “Let’s skip dinne
 
 <div align="center">
 
-**Show the source. Keep the next step editable.**
+**Stay curious. Stay free.**
 
 </div>
