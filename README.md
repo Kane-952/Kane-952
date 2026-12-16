@@ -4,7 +4,7 @@
 
 **Agent Systems · Retrieval · AI Products**
 
-我做能把答案追溯到原文、把下一步交给人确认的 AI 工具。
+在确定的逻辑里，寻找无限的可能。
 
 [English](https://github.com/Kane-952/Kane-952/blob/main/README.en.md) · [Projects](#-selected-work) · [Open Source](#-open-source) · [Activity](https://github.com/Kane-952?tab=overview#year-list-container)
 
@@ -51,8 +51,8 @@
 
 <div align="center">
 
-**让人看得懂依据，也改得了结果。**
+**保持好奇，忠于自由。**
 
-*Show the source. Keep the next step editable.*
+*Stay curious. Stay free.*
 
 </div>
